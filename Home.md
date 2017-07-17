@@ -6,6 +6,7 @@ We're serious about being community driven, so everyone is welcome to join our o
 
 ### Registration
 You can register for the planning sessions here:
+
 https://www.eventbrite.com/e/netlify-cms-planning-session-bi-weekly-tickets-35794058994
 
 ### How to join
