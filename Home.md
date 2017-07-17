@@ -2,7 +2,7 @@
 This wiki is a forum for project planning. It includes agendas for upcoming meetings and notes from past meetings.
 
 ## Planning Sessions
-We're serious about being community driven, so everyone is welcome to join our open, bi-weekly planning sessions. They're web based, last about an hour, and are geared toward contributors or those interested in contributing. Check the meeting agendas in the sidebar for upcoming dates and times.
+We're serious about being community driven, so everyone is welcome to join our open, bi-weekly planning sessions. They're web based, last about an hour, and are geared toward contributors and those interested in contributing. Check the meeting agendas in the sidebar for upcoming dates and times.
 
 ### How to join
 On the web:
