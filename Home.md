@@ -4,6 +4,10 @@ This wiki is a forum for project planning. It includes agendas for upcoming meet
 ## Planning Sessions
 We're serious about being community driven, so everyone is welcome to join our open, bi-weekly planning sessions. They're web based, last about an hour, and are geared toward contributors and those interested in contributing. Check the meeting agendas in the sidebar for upcoming dates and times.
 
+### Registration
+You can register for the planning sessions here:
+https://www.eventbrite.com/e/netlify-cms-planning-session-bi-weekly-tickets-35794058994
+
 ### How to join
 On the web:
 https://bluejeans.com/278173690/7613
