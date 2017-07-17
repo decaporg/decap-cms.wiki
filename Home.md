@@ -1,0 +1,20 @@
+# Development Planning
+This wiki is a forum for project planning. It includes agendas for upcoming meetings and notes from past meetings.
+
+## Planning Sessions
+We're serious about being community driven - everyone is welcome to join our bi-weekly planning sessions. They're web based, last about an hour, and are geared toward contributors or those interested in contributing. Check the meeting agendas in the sidebar for upcoming dates and times.
+
+### How to join
+On the web:
+https://bluejeans.com/278173690/7613
+
+By phone:
+1. +1.408.740.7256 (United States)
+
+   +1.408.317.9253 (Alternate number)
+   
+
+   (http://bluejeans.com/numbers)
+
+2. Enter Meeting ID: 278173690
+
