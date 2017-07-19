@@ -11,7 +11,7 @@ https://www.eventbrite.com/e/netlify-cms-planning-session-bi-weekly-tickets-3579
 
 ### How to join
 On the web:
-https://bluejeans.com/278173690/7613
+https://bluejeans.com/278173690
 
 By phone:
 1. +1.408.740.7256 (United States)
